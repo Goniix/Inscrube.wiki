@@ -6,3 +6,6 @@
 
 **Piercer**: Any excess damage I deal is redirected behind my target
 >(behind)
+
+**Mightyleap**: Any damage targeting something behind me is redirected toward me
+>(behind)
