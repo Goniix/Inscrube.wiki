@@ -1,1 +1,3 @@
-Rules of the game
+Déroulement général (TODO)
+
+Une partie se déroule sur un plateau de 4 rangées de 4 cartes, 2 rangées pour chaque joueur. Le but du jeu est d’amener la vie du joueur adverse à 0. Les cartes ont des effets et coutent des ressources diverses pour être posées sur le plateau. Un joueur peut décider de lancer une attaque à la place de jouer une carte si il possède le jeton d'attaque, qui change de joueur à chaque round. Les joueurs peuvent passer leur tout pour laisser l'adversaire jouer, et le round se termine lorsque les 2 joueurs on passé. Les joueurs récupèrent des ressources au début de chaque round.
