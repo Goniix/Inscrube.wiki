@@ -1,8 +1,8 @@
-# Welcome to the Inscrube wiki!
+# Bienvenue sur le wiki d'Inscrube!
 
-Here you will be able to find all the informations about the game!
+Vous trouverez ici toutes les infos sur le jeu (quand j'ai le temps de les compléter...)
 
-#Règles (TODO)
+# Règles (TODO)
 
 - Une partie se déroule sur un plateau de 4 rangées de 4 cartes, 2 rangées pour chaque joueur.
   ```
